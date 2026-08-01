@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Health Fitness Tracker</string>
+
+    <!-- Firebase Google Sign-In Web Client ID -->
+    <string name="default_web_client_id">
+        305830594811-4rqievdfadgbk31g4e07atd12ij1ifvo.apps.googleusercontent.com
+    </string>
+
+</resources>

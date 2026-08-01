@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "118743928460",
+    "project_id": "health-fitness-tracker-30960",
+    "storage_bucket": "health-fitness-tracker-30960.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118743928460:android:823943635d5c3f300fb5a9",
+        "android_client_info": {
+          "package_name": "com.example.healthfitnesstrackerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCD0LwFPlTprfRfiXuR6GQKPRoZRllWVDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
